@@ -57,6 +57,7 @@
 *Can a developer you've never met pick this up? Handoff is the whole promise.*
 
 - [x] **README present** — README found
+- [x] **README is substantive (sections + usage + examples)** — 74 lines, 8 sections, code + usage
 - [x] **Architecture documented** — architecture doc/dir found
 - [x] **.env.example for onboarding** — .env.example present
 
