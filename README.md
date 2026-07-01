@@ -1,6 +1,6 @@
 # Feedback Board
 
-[![Launch Readiness](https://img.shields.io/badge/Launch_Readiness-100%2F100_(A)-brightgreen)](./LAUNCH-READINESS.md)
+[![Launch Readiness](https://img.shields.io/badge/Launch_Readiness-100%2F100_%28A%29-brightgreen)](./LAUNCH-READINESS.md)
 [![CI](https://github.com/sumitvairagar/bettervibe-feedback-board-gold/actions/workflows/ci.yml/badge.svg)](https://github.com/sumitvairagar/bettervibe-feedback-board-gold/actions)
 [![Coverage](https://img.shields.io/badge/coverage-100%25_lines-brightgreen)](./vitest.config.ts)
 [![TypeScript](https://img.shields.io/badge/TypeScript-strict-blue)](./tsconfig.json)
