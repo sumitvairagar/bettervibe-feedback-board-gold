@@ -1,6 +1,6 @@
 # Launch Readiness Report
 
-**Repo:** `samples/feedback-board-gold`  ·  **7 source files**  ·  2026-07-01
+**Repo:** `samples/feedback-board-gold`  ·  **7 source files**  ·  **Stack:** TypeScript (8), JavaScript (1)  ·  2026-07-02
 
 ## 100/100 — A — launch-ready
 
@@ -33,7 +33,7 @@
 - [x] **No known dependency vulnerabilities** — Could not run `npm audit` (offline or no lockfile) — verify manually.
 
 ### 🏗️ Architecture & Maintainability — 24/24 (100%)
-*Clean structure and type safety are what let a real dev team take this over without a rewrite.*
+*Clean structure and type safety are what let a real team take this over without a rewrite.*
 
 - [x] **No oversized 'god' files** — no file over 400 lines
 - [x] **Modular structure (separated concerns)** — code split across modules
@@ -45,7 +45,7 @@
 ### 🔁 Repetition (DRY) — 8/8 (100%)
 *Copy-paste is the signature smell of AI-generated code — GitClear measured 4x duplication after AI adoption. It's where bugs multiply.*
 
-- [x] **Low code duplication** — 0.0% of 6-line blocks structurally duplicated (identifiers normalized)
+- [x] **Low code duplication** — 0.0% of 6-line blocks structurally duplicated
 
 ### ⚙️ CI / CD — 10/10 (100%)
 *Without CI, tests never run automatically — the safety net exists but nobody's holding it.*
